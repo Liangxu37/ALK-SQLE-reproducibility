@@ -1,0 +1,5 @@
+Panel	Input	Measure
+a	data/S20_tumour_rank_comparison.csv; data/tumour_all1440_rank_context.csv	Percentiles for 1,075 pathways with finite scores in the acute and nine-day lung cancer cell series
+b	data/host_condition_programmes.csv; data/fixed_programme_selection.csv; data/HEPG2_all18_condition_metadata.tsv	Twelve pathways in 15 quality-controlled HepG2 conditions
+c	data/Review_C_SQLE_host_all_conditions.csv	15 inferred SQLE transcript z scores in 24 h HepG2 conditions
+d	data/Review_C_SQLE_tumour_all_contrasts.csv	26 limma drug-control contrasts for SQLE in lung cancer cells

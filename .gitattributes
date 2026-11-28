@@ -1,0 +1,3 @@
+# Preserve the historical script bytes on checkout, including the audited Figure 1 file.
+*.R -text
+*.py -text

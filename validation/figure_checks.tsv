@@ -1,0 +1,30 @@
+figure	reference	normalized_text_match	all_numeric_tokens_match	numerical_evidence	mean_absolute_visual_difference_0_to_255
+F1	Main_figures/Figure_1.pdf	PASS	PASS	CROWN counts and confidence intervals; lipid medians; pathway scores and CAMERA	0.77206
+F2	Main_figures/Figure_2.pdf	PASS	PASS	Functional evidence intersection and ranked candidate ledger	1.38069
+F3	Main_figures/Figure_3.pdf	PASS	PASS	Emmer workbook match; all 60 guide observations and four SQLE effects	0.96251
+F4	Main_figures/Figure_4.pdf	PASS	PASS	All 2,512 spatial association tests	2.45072
+F5	Main_figures/Figure_5.pdf	PASS	PASS	All 588 Visium tests and section QC	0.60076
+F6	Main_figures/Figure_6.pdf	PASS	PASS	943 parents, 45 ranked compounds and 316 scored fixed poses	1.87426
+F7	Main_figures/Figure_7.pdf	PASS	PASS	6,000 trajectory geometry frames and 600 endpoint energy frames	0.48842
+S1	Supplementary_Information.pdf, p. 3 (embedded figure)	PASS	PASS	Counts and labels in the compiled vector artwork	14.50584
+S2	Supplementary_Information.pdf, p. 4 (embedded figure)	PASS	PASS	Saved-object redraw and source-record coverage; hepatic data recalculated independently	6.31081
+S3	Supplementary_Information.pdf, p. 5 (embedded figure)	PASS	PASS	Archived vector-layer assembly and 26 published SQLE contrasts	1.91765
+S4	Supplementary_Information.pdf, p. 6 (embedded figure)	PASS	PASS	Complete sterol reaction effect table	8.13817
+S5	Supplementary_Information.pdf, p. 7 (embedded figure)	PASS	PASS	Complete reporter table and the matched-gene Monte Carlo tails	6.22341
+S6	Supplementary_Information.pdf, p. 8 (embedded figure)	PASS	PASS	Public functional workbooks and archived LDL association tables	9.24901
+S7	Supplementary_Information.pdf, p. 9 (embedded figure)	PASS	PASS	Archived 200-gene by 20-assay figure matrix	16.29263
+S8	Supplementary_Information.pdf, p. 10 (embedded figure)	PASS	PASS	All 2,512 spatial association tests	18.7345
+S9	Supplementary_Information.pdf, p. 11 (embedded figure)	PASS	PASS	All 2,512 spatial association tests	14.86469
+S10	Supplementary_Information.pdf, p. 12 (embedded figure)	PASS	PASS	All 588 Visium tests and section QC	17.30606
+S11	Supplementary_Information.pdf, p. 13 (embedded figure)	PASS	PASS	Archived calibration panels and structural ranking checks	8.63026
+S12	Supplementary_Information.pdf, p. 14 (embedded figure)	PASS	PASS	Recomputed residue contacts and endpoint energies	7.17075
+S13	Supplementary_Information.pdf, p. 15 (embedded figure)	PASS	PASS	Archived donor-score blocks and full 92-program gene-set analysis replay	3.45875
+S14	Supplementary_Information.pdf, p. 16 (embedded figure)	PASS	PASS	Archived donor-score blocks and full 92-program gene-set analysis replay	3.68928
+S15	Supplementary_Information.pdf, p. 17 (embedded figure)	PASS	PASS	Archived donor-score blocks and full 92-program gene-set analysis replay	3.13034
+S16	Supplementary_Information.pdf, p. 18 (embedded figure)	PASS	PASS	Full donor-level contrasts, pseudobulk CAMERA and within-donor tests	1.98837
+S17	Supplementary_Information.pdf, p. 19 (embedded figure)	PASS	PASS	Full donor-level contrasts, pseudobulk CAMERA and within-donor tests	2.9195
+S18	Supplementary_Information.pdf, p. 20 (embedded figure)	PASS	PASS	Full donor-level contrasts, pseudobulk CAMERA and within-donor tests	2.39526
+S19	Supplementary_Information.pdf, p. 21 (embedded figure)	PASS	PASS	Gene loadings, leave-one-donor-out checks and 20 immune-function contrasts	7.74765
+S20	Supplementary_Information.pdf, p. 22 (embedded figure)	PASS	PASS	Rarefaction table and six depth-50 tests	1.41588
+S21	Supplementary_Information.pdf, p. 23 (embedded figure)	PASS	PASS	Rarefaction table and six depth-50 tests; archived embeddings for drawing	2.11348
+S22	Supplementary_Information.pdf, p. 24 (embedded figure)	PASS	PASS	34,939 recurrent axes and 3,678 NicheNet matched-background tests	6.1486

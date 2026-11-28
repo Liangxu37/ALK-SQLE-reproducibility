@@ -1,0 +1,49 @@
+{
+  "crown.json": {
+    "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC11458101/unicode",
+    "record": "CROWN5_PMC11458101_bioc.json",
+    "sha256": "d890006759bebd5e5c19213e2a87cbfc39d8d65e7ff494b2801270c2a90d6279"
+  },
+  "huh7_lipids.pdf": {
+    "url": "https://doi.org/10.3390/ijms23179986",
+    "record": "ijms-1877692-supplementary.pdf",
+    "sha256": "5de720f533652f7f6f852bdf402b4f2bfbdfc86f55757a98d164852afe5d7b45"
+  },
+  "emmer_rich.xlsx": {
+    "url": "https://doi.org/10.1371/journal.pgen.1009285.s008",
+    "record": "Emmer2021_primary_rich.xlsx",
+    "sha256": "324ab3c3db82873e0499273dc37e3d421a036b75ee79239e439f2d06ea10000c"
+  },
+  "emmer_depleted.xlsx": {
+    "url": "https://doi.org/10.1371/journal.pgen.1009285.s009",
+    "record": "Emmer2021_primary_depleted.xlsx",
+    "sha256": "690d771b40095ea47d9cd45265925185ed75d60a3f497c6f276c9ec919f2a35a"
+  },
+  "emmer_wt.xlsx": {
+    "url": "https://doi.org/10.1371/journal.pgen.1009285.s010",
+    "record": "Emmer2021_secondary_screen.xlsx",
+    "sha256": "783317928fda5bf4ae609219538d3e6af9b0105f2878ebc3bc0c13081e4d5a46"
+  },
+  "emmer_ldlr.xlsx": {
+    "url": "https://doi.org/10.1371/journal.pgen.1009285.s014",
+    "record": "Emmer2021_s014_LDLR_KO.xlsx",
+    "sha256": "08585d995bf7307adc8ba5e765b7be281892beebfad18a742470e3e59410ec33"
+  },
+  "hamilton.xlsx": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203276/#supplementary-materials",
+    "record": "PMC10203276_mmc3.xlsx",
+    "sha256": "f61718679cae64d838f7d8bbf23ab490b8197901d92a3fcc8108729c4ad2f8d1"
+  },
+  "hgnc_symbols.tsv.gz": {
+    "url": "https://www.genenames.org/download/archive/",
+    "record": "HGNC complete set, symbol and synonyms",
+    "source_sha256": "d93ce6b22d01dc1e1ded28857246951d605ead47ed17ef973ad1142b1d13bed0",
+    "sha256": "83abe21af4fe697db40f6a3309e5a8ac384e727a96ff00fe6ec93e896db15d70"
+  },
+  "sterol_program.json": {
+    "url": "https://reactome.org/content/detail/R-HSA-191273",
+    "record": "Archived analytic gene membership of R-HSA-191273",
+    "source_sha256": "2676078a16a889f3b7620a197142092b16f6e8650533b77817785717b1f9c74a",
+    "sha256": "6e1e6c366415a0169e7af6ce21c0d096b30f603fad307f14f9fe4af49f81edb2"
+  }
+}

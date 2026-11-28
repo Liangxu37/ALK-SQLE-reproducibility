@@ -1,0 +1,16 @@
+{
+  "lipid_source": "Verdura et al., Int J Mol Sci 2022, DOI 10.3390/ijms23179986, Tables S1–S7",
+  "source_url": "https://doi.org/10.3390/ijms23179986",
+  "original_pdf_sha256": "5de720f533652f7f6f852bdf402b4f2bfbdfc86f55757a98d164852afe5d7b45",
+  "original_pdf_project_path": "inputs/analysis_v4/lorlatinib_hepatic/ijms-1877692-supplementary.pdf",
+  "inputs": {
+    "source_inputs\\ijms-1877692-supplementary-raw.txt": "987951a6ced54e4d93de248b7b942f9368cef2843454424ba88c82a890c630df",
+    "source_inputs\\Review_A_all124_lipids.csv": "be317057fbed390a7f923bd45c964b4e25d9d6a38c30330c7a2f933697162a02",
+    "source_inputs\\source_manifest.json": "b389c265afa3d0dd28e36063b0092027607e0a0b73f2cec941215184afc5d7aa",
+    "source_inputs\\pathway_inputs\\fixed_programme_selection.csv": "f2bc5d12468efef8d57fc2ebd134cafa10c80b19f287de49ee66f727fbaeafb6",
+    "source_inputs\\pathway_inputs\\HEPG2_all18_condition_metadata.tsv": "0aa623ce4d1d33835c742b9e6a9dd29f672cc1b004af824acfc2ce395777662d",
+    "source_inputs\\pathway_inputs\\host_all1257.csv": "27f7592bdb0014fe5ec8d669c6c907e8b271097bcf982d5c245387015ef7e44d",
+    "source_inputs\\pathway_inputs\\host_condition_programmes.csv": "dbf6da30c454ea3c4ac661da093f35b7c33ba96f5541502ac7ed7944bd4ecf3a",
+    "source_inputs\\pathway_inputs\\tumour_all1440_rank_context.csv": "b7da4c398d15576038922c74ad2458e9cb697c352453f33319a55f15fb541867"
+  }
+}

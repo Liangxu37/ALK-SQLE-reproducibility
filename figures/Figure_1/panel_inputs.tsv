@@ -1,0 +1,6 @@
+Panel	Input	Measure
+a	data/CROWN.csv; validation/CROWN5_treatment_months.csv	Patient count, treatment-group denominator, follow-up and independent-group Newcombe risk-difference interval
+b	data/all124_lipids.csv	124 treated-to-control ratios of median concentrations
+c	data/all124_lipids.csv	Untreated and treated medians and quartiles for six TG/CE species
+d	data/host_all1257.csv; data/host_condition_programmes.csv; validation/HepG2_all_project_pathway_ranks.csv; validation/HepG2_cholesterol_all_15_conditions.csv	Pathway rankings, median scores, passing conditions
+e	data/host_all1257.csv; validation/Mouse_pathway_rank_denominators.csv	Direction, adjusted P value, number of ortholog-mapped genes and rank

@@ -1,0 +1,12 @@
+name: sqle-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - pandas=2.3.3
+  - rdkit=2026.03.1
+  - mdtraj=1.11.1
+  - openmm=8.4.0
+  - vina=1.2.7

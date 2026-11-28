@@ -1,0 +1,12 @@
+.work/
+results/
+*.tar.gz
+*.tar.gz.sha256
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+.venv/

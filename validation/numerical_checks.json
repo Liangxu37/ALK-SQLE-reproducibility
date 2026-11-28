@@ -1,0 +1,235 @@
+[
+  {
+    "test": "F2 ranked host and functional union",
+    "rows": 23633,
+    "values": 118165,
+    "columns": [
+      "biological_rank",
+      "priority_tier",
+      "n_primary_papers_significant",
+      "recurrent_lipid_program_member",
+      "independent_primary_recurrence"
+    ],
+    "absolute_and_relative_tolerance": 0,
+    "maximum_absolute_difference": 0,
+    "passed": true
+  },
+  {
+    "test": "F1d displayed drug and pathway conditions",
+    "rows": 180,
+    "values": 540,
+    "columns": [
+      "mean_z",
+      "PValue",
+      "FDR_family"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 0,
+    "passed": true
+  },
+  {
+    "test": "F1e mouse CAMERA, mapped pathways",
+    "rows": 1155,
+    "values": 2310,
+    "maximum_absolute_difference": 1.4988010832439613e-14,
+    "passed": true
+  },
+  {
+    "test": "F4/S8/S9 dualSIMS",
+    "rows": 2512,
+    "values": 7536,
+    "columns": [
+      "partial_spearman",
+      "permutation_p",
+      "FDR"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "test": "F5/S10 Visium",
+    "rows": 588,
+    "values": 1764,
+    "columns": [
+      "partial_spearman",
+      "permutation_p",
+      "FDR_all_section_tests"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 9.992007221626409e-16,
+    "passed": true
+  },
+  {
+    "test": "F5/S10 tissue sections",
+    "rows": 5,
+    "values": 20,
+    "columns": [
+      "input_spots",
+      "retained_spots",
+      "median_umi",
+      "median_genes"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 0,
+    "passed": true
+  },
+  {
+    "test": "S4 complete GPR reaction effects",
+    "rows": 1192,
+    "values": 4768,
+    "columns": [
+      "effect",
+      "exact_label_p",
+      "exact_label_BH",
+      "effect_ORsum"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 0,
+    "passed": true
+  },
+  {
+    "test": "S5 metabolite neighborhoods",
+    "rows": 60947,
+    "values": 243788,
+    "columns": [
+      "n_measured_genes",
+      "reporter_z",
+      "competitive_p",
+      "competitive_BH_all_metabolites"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 4.981554324601234e-08,
+    "passed": true
+  },
+  {
+    "test": "S13–18 patient-level full gene-set tests",
+    "rows": 276,
+    "values": 828,
+    "columns": [
+      "difference_ALK_minus_WT",
+      "p_exact",
+      "FDR"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 5.551115123125783e-16,
+    "passed": true
+  },
+  {
+    "test": "S16–18 pseudobulk CAMERA",
+    "rows": 202,
+    "values": 404,
+    "columns": [
+      "PValue",
+      "FDR_within_family"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 3.902433931557425e-14,
+    "passed": true
+  },
+  {
+    "test": "S16–18 within-patient permutations",
+    "rows": 184,
+    "values": 552,
+    "columns": [
+      "paired_difference",
+      "p_exact",
+      "FDR_all184"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 4.996003610813204e-16,
+    "passed": true
+  },
+  {
+    "test": "S19 NMF_gene_loadings.tsv",
+    "rows": 384,
+    "values": 1536,
+    "columns": [
+      "MP1",
+      "MP2",
+      "MP3",
+      "MP4"
+    ],
+    "absolute_and_relative_tolerance": 1e-05,
+    "maximum_absolute_difference": 2.983724378680108e-16,
+    "passed": true
+  },
+  {
+    "test": "S19 NMF_LODO_gene_and_score_stability.tsv",
+    "rows": 36,
+    "values": 72,
+    "columns": [
+      "gene_loading_cosine",
+      "held_out_score_spearman"
+    ],
+    "absolute_and_relative_tolerance": 1e-05,
+    "maximum_absolute_difference": 1.5543122344752192e-15,
+    "passed": true
+  },
+  {
+    "test": "S19 NMF_nonlipid_function_all20.tsv",
+    "rows": 20,
+    "values": 60,
+    "columns": [
+      "mean_fisher_rho",
+      "p_exact",
+      "FDR_all20"
+    ],
+    "absolute_and_relative_tolerance": 1e-05,
+    "maximum_absolute_difference": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "test": "S20/S21 depth-50 tests",
+    "rows": 6,
+    "values": 18,
+    "columns": [
+      "difference_ALK_minus_WT",
+      "p_exact",
+      "FDR"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 2.886579864025407e-15,
+    "passed": true
+  },
+  {
+    "test": "S20/S21 rarefaction",
+    "rows": 28,
+    "values": 84,
+    "columns": [
+      "mean",
+      "sampling_q025",
+      "sampling_q975"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 4.996003610813204e-16,
+    "passed": true
+  },
+  {
+    "test": "S22 intercellular recurrence",
+    "rows": 34939,
+    "values": 139756,
+    "columns": [
+      "eligible_donors",
+      "joint_top10_donors",
+      "median_specificity_percentile",
+      "median_magnitude_percentile"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 0,
+    "passed": true
+  },
+  {
+    "test": "S22 NicheNet",
+    "rows": 3678,
+    "values": 11034,
+    "columns": [
+      "pearson",
+      "matched_null_p",
+      "FDR_all_receiver_ligands"
+    ],
+    "absolute_and_relative_tolerance": 1e-07,
+    "maximum_absolute_difference": 0,
+    "passed": true
+  }
+]

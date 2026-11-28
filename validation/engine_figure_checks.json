@@ -1,0 +1,52 @@
+{
+  "GNINA": {
+    "poses": 316,
+    "max_abs_pose_property_errors": {
+      "CNNaffinity": 2.3842000000939834e-06,
+      "CNNscore": 2.9810000001795345e-07,
+      "minimizedAffinity": 0.0
+    },
+    "figure_6b_parent_compounds": 45,
+    "max_abs_figure_6b_pK_errors": {
+      "combined": 2.500000000793534e-06,
+      "6C6N": 5.00000000069889e-06,
+      "6C6P": 4.999999999810711e-06
+    },
+    "max_abs_figure_6b_rank_errors": {
+      "cnn_affinity_rank": 0.0,
+      "vina_rank": 0.0,
+      "vinardo_rank": 0.0,
+      "6C6N_affinity_rank": 0.0,
+      "6C6P_affinity_rank": 0.0
+    },
+    "active_first_control_orderings": 7,
+    "total_control_orderings": 8,
+    "max_abs_control_delta_pK_error": 9.999999999676934e-06,
+    "belumosudil_combined_pK": 8.3821675,
+    "belumosudil_6C6N_pK": 8.3659,
+    "belumosudil_6C6P_pK": 8.398435
+  },
+  "Amber": {
+    "frames": 600,
+    "replicates": 6,
+    "max_abs_frame_errors_kcal_mol": {
+      "BOND": 7.573064690121713e-29,
+      "ANGLE": 1.0097419586828951e-28,
+      "DIHED": 2.0194839173657902e-28,
+      "UB": 0.0,
+      "IMP": 0.0,
+      "CMAP": 0.0,
+      "VDWAALS": 0.0,
+      "EEL": 3.552713678800501e-15,
+      "1-4 VDW": 7.573064690121713e-29,
+      "1-4 EEL": 4.0389678347315804e-28,
+      "EGB": 3.552713678800501e-15,
+      "ESURF": 0.0,
+      "DELTA G gas": 0.0,
+      "DELTA G solv": 9.094947017729282e-13,
+      "DELTA TOTAL": 0.0
+    },
+    "max_abs_replicate_mean_error_kcal_mol": 0.0,
+    "max_abs_replicate_quartile_error_kcal_mol": 0.0
+  }
+}
