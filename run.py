@@ -2,6 +2,7 @@
 """Prepare the analysis workspace, run a module, or render a manuscript figure."""
 
 import argparse
+from contextlib import ExitStack
 import csv
 import hashlib
 import importlib.util
@@ -14,6 +15,7 @@ import sys
 import tarfile
 import tempfile
 import time
+import zipfile
 from xml.sax.saxutils import escape
 
 REPO = Path(__file__).resolve().parent
@@ -41,26 +43,50 @@ def read_tsv(path):
 
 def check_data(archive, destination=None):
     remaining = {row["path"]: row for row in read_tsv(REPO / "data_manifest.tsv")}
-    with tarfile.open(archive, "r|gz") as inputs:
-        for member in inputs:
-            if not member.isfile() or member.name not in remaining:
-                raise ValueError(f"Unexpected archive entry: {member.name}")
-            expected = remaining.pop(member.name)
-            if member.size != int(expected["bytes"]):
-                raise ValueError(f"Input size differs: {member.name}")
+    with ExitStack() as stack:
+        if zipfile.is_zipfile(archive):
+            # The Zenodo deposit also contains historical scripts and results.
+            inputs = stack.enter_context(zipfile.ZipFile(archive))
+            members = (
+                (entry.filename, entry.file_size, entry)
+                for entry in inputs.infolist()
+                if not entry.is_dir()
+            )
+            open_member = inputs.open
+            allow_extras = True
+        else:
+            inputs = stack.enter_context(tarfile.open(archive, "r|gz"))
+            members = (
+                (entry.name, entry.size if entry.isfile() else None, entry)
+                for entry in inputs
+            )
+            open_member = inputs.extractfile
+            allow_extras = False
+        seen = set()
+        for name, size, entry in members:
+            if size is None:
+                raise ValueError(f"Unexpected archive entry: {name}")
+            if name not in remaining:
+                if not allow_extras or name in seen:
+                    raise ValueError(f"Unexpected archive entry: {name}")
+                continue
+            seen.add(name)
+            expected = remaining.pop(name)
+            if size != int(expected["bytes"]):
+                raise ValueError(f"Input size differs: {name}")
             digest = hashlib.sha256()
-            with inputs.extractfile(member) as source:
+            with open_member(entry) as source:
                 if destination is None:
                     digest = hashlib.file_digest(source, "sha256")
                 else:
-                    target = destination / member.name
+                    target = destination / name
                     target.parent.mkdir(parents=True, exist_ok=True)
                     with target.open("wb") as handle:
                         while chunk := source.read(1024 * 1024):
                             handle.write(chunk)
                             digest.update(chunk)
             if digest.hexdigest() != expected["sha256"]:
-                raise ValueError(f"Input checksum differs: {member.name}")
+                raise ValueError(f"Input checksum differs: {name}")
     if remaining:
         raise ValueError(f'Missing archive entries: {", ".join(sorted(remaining))}')
 

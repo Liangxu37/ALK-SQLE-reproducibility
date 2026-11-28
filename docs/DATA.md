@@ -1,6 +1,6 @@
 # Data and reference files
 
-The companion archive `ALK-SQLE-verified-inputs.tar.gz` contains the inputs and frozen comparison tables required by the staged workflow. It is distributed separately from the GitHub source tree. [data_manifest.tsv](../data_manifest.tsv) lists the relative path, byte size and SHA-256 of every file. `run.py prepare` checks each file before staging the scripts. Archive-level SHA-256 is delivered beside the archive.
+Download `ALK_SQLE_reproducibility.zip` via the manuscript's Zenodo reviewer link. Follow the [download and preparation steps](../README.md#download-and-prepare-the-zenodo-data). [data_manifest.tsv](../data_manifest.tsv) lists the relative path, byte size and SHA-256 of the input and comparison files. `run.py prepare` verifies and extracts those entries and stages the GitHub scripts in the workspace. The standalone `ALK-SQLE-verified-inputs.tar.gz` is also supported when supplied separately.
 
 | Topic | Where to find the inputs |
 | --- | --- |
@@ -12,4 +12,4 @@ The companion archive `ALK-SQLE-verified-inputs.tar.gz` contains the inputs and 
 | Structural inputs | DrugCentral records, PDB [6C6N](https://www.rcsb.org/structure/6C6N) and [6C6P](https://www.rcsb.org/structure/6C6P), fixed poses, processed trajectory coordinates, and Amber inputs. Full original DCD trajectories are not in the companion archive. |
 | Artwork | Figure S1 credits and reuse terms are listed in [artwork_sources.tsv](../figures/Figure_S1/artwork_sources.tsv). |
 
-[FIGURES.md](FIGURES.md) maps each of the 29 plates to its direct input path and command. Some paths in the extracted archive retain historical figure numbers and script-relative directory names. Cite the underlying sources under their original terms. The archive contains third-party inputs whose public redistribution terms vary. The local companion archive is provided for reproduction and has not been deposited by this package.
+[FIGURES.md](FIGURES.md) maps each of the 29 plates to its direct input path and command. Some paths in the extracted archive retain historical figure numbers and script-relative directory names. Cite the underlying sources under their original terms. The archive contains third-party inputs whose public redistribution terms vary.
